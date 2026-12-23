@@ -1,0 +1,7 @@
+
+.env
+chroma_db/
+data/raw_data/
+data/extracted_data/
+data/processed_data/
+data/metadata/
